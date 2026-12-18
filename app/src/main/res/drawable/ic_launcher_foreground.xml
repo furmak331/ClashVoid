@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ClashVoid launcher mark: the arena as a diamond, with the Void Core glowing in the middle.
+     Adaptive icons are 108dp; everything important stays inside the central 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 L81,54 L54,81 L27,54 Z"
+        android:strokeWidth="4"
+        android:strokeColor="#FF4DA3FF" />
+    <path
+        android:fillColor="#FFE8FF5A"
+        android:pathData="M54,42 L66,54 L54,66 L42,54 Z" />
+</vector>

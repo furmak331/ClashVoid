@@ -1,0 +1,9 @@
+# Keep the Gradle wrapper scripts working on every OS.
+# The Unix start script must use LF line endings.
+/gradlew        text eol=lf
+
+# Windows script files use CRLF.
+*.bat           text eol=crlf
+
+# Binary files must never be touched.
+*.jar           binary

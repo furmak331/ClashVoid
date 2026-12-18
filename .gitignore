@@ -1,0 +1,18 @@
+# Gradle and build output
+.gradle/
+**/build/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific settings (SDK path) — never commit
+local.properties
+
+# OS noise
+.DS_Store
+Thumbs.db

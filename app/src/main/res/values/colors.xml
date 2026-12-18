@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The window color shown before Compose draws its first frame (no white flash). -->
+    <color name="void_background">#FF0B0F14</color>
+    <color name="void_icon_background">#FF0B0F14</color>
+</resources>

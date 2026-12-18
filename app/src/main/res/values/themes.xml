@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A plain dark window. Compose's MaterialTheme (ui/theme/Theme.kt) styles everything inside it. -->
+    <style name="Theme.ClashVoid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/void_background</item>
+    </style>
+</resources>
